@@ -7,6 +7,7 @@ import {
 } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import SeoHead from "./components/SeoHead";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import ApplyLoan from "./pages/ApplyLoan";
@@ -27,6 +28,7 @@ function App() {
   return (
     <Router>
       <ScrollToTop />
+      <SeoHead />
       <div className="app-container relative min-h-screen flex flex-col justify-between">
         <Navbar />
 

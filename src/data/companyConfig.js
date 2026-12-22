@@ -23,7 +23,7 @@ export const COMPANY_CONFIG = {
   phoneTel: "tel:+918273078351",
   email: "support@utkarshfinance.net",
   emailMailto: "mailto:support@utkarshfinance.net",
-  websiteDomain: "utkarshfinance.net",
+  websiteDomain: "www.utkarshfinance.info",
   workingHours: "Mon – Sat, 9:30 AM – 6:30 PM IST",
 
   // Registered & Operational Addresses

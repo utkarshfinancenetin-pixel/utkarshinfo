@@ -20,8 +20,8 @@ import {
   Star,
   Quote,
 } from "lucide-react";
-import heroImg from "../assets/hero-loan.png";
-import aboutImg from "../assets/about-trust.png";
+import heroImg from "../assets/hero-loan.webp";
+import aboutImg from "../assets/about-trust.webp";
 import { LOAN_PRODUCTS } from "../data/loanProducts";
 import "./Home.css";
 
