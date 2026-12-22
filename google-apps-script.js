@@ -1,11 +1,11 @@
 /**
  * =========================================================================
  * UTKARSH FINANCE - GOOGLE APPS SCRIPT WEB APP FOR GOOGLE SHEETS
- * Spreadsheet ID: 12SyKh0ARrLAPICFm-_ZVXp-CymKxMfrd0X4QUYYftm8
+ * Spreadsheet ID: 17Qfe5Q4wj5i2F17o0yJUAen3S31mXoKvkj5P_ferMQ4
  * =========================================================================
  * 
  * HOW TO INSTALL (2 Minutes):
- * 1. Open your Google Sheet (https://docs.google.com/spreadsheets/d/12SyKh0ARrLAPICFm-_ZVXp-CymKxMfrd0X4QUYYftm8/edit)
+ * 1. Open your Google Sheet (https://docs.google.com/spreadsheets/d/17Qfe5Q4wj5i2F17o0yJUAen3S31mXoKvkj5P_ferMQ4/edit)
  * 2. In the top menu, click on "Extensions" > "Apps Script".
  * 3. Delete any default code in Code.gs and paste THIS ENTIRE FILE.
  * 4. Click the "Save" icon (Floppy disk).
@@ -29,7 +29,7 @@ function doPost(e) {
     var ss = SpreadsheetApp.getActiveSpreadsheet();
     if (!ss) {
       // Fallback if not running bound to active spreadsheet
-      ss = SpreadsheetApp.openById("12SyKh0ARrLAPICFm-_ZVXp-CymKxMfrd0X4QUYYftm8");
+      ss = SpreadsheetApp.openById("17Qfe5Q4wj5i2F17o0yJUAen3S31mXoKvkj5P_ferMQ4");
     }
 
     // Extract parameters from POST (supports form-urlencoded and JSON)
